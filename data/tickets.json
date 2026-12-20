@@ -1,0 +1,38 @@
+[
+    {
+        "ticket_id": "TKT-1002",
+        "requester_name": "SAM",
+        "requester_email": "SAM@EMAIL.COM",
+        "category": "Hardware",
+        "description": "NOT WORKING",
+        "priority": "Low",
+        "status": "Open",
+        "assigned_to": "SAM",
+        "created_at": "2026-12-20 09:36:58.088056",
+        "updated_at": "2026-12-20 09:36:58.088056"
+    },
+    {
+        "ticket_id": "TKT-1003",
+        "requester_name": "Hello",
+        "requester_email": "hello@emila.com",
+        "category": "Network",
+        "description": "out",
+        "priority": "High",
+        "status": "Resolved",
+        "assigned_to": "",
+        "created_at": "2026-12-20 09:37:46.030628",
+        "updated_at": "2026-12-20 09:38:38.347299"
+    },
+    {
+        "ticket_id": "TKT-1004",
+        "requester_name": "jiis",
+        "requester_email": "ji@email.com",
+        "category": "Hardware",
+        "description": "ju",
+        "priority": "Low",
+        "status": "Open",
+        "assigned_to": "",
+        "created_at": "2026-12-20 15:54:09.555517",
+        "updated_at": "2026-12-20 15:54:09.555517"
+    }
+]

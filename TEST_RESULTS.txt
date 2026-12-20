@@ -1,0 +1,23 @@
+test_blank_requester (test_ticket_manager.HelpdeskTests.test_blank_requester) ... ok
+test_confirm_delete_and_no_id_reuse (test_ticket_manager.HelpdeskTests.test_confirm_delete_and_no_id_reuse) ... ok
+test_create_valid_and_reload (test_ticket_manager.HelpdeskTests.test_create_valid_and_reload) ... ok
+test_decline_deletion (test_ticket_manager.HelpdeskTests.test_decline_deletion) ... ok
+test_duplicate_rejected (test_ticket_manager.HelpdeskTests.test_duplicate_rejected) ... ok
+test_edit_and_clear_assignee (test_ticket_manager.HelpdeskTests.test_edit_and_clear_assignee) ... ok
+test_empty_and_whitespace (test_ticket_manager.HelpdeskTests.test_empty_and_whitespace) ... ok
+test_full_menu (test_ticket_manager.HelpdeskTests.test_full_menu) ... ok
+test_invalid_inputs (test_ticket_manager.HelpdeskTests.test_invalid_inputs) ... ok
+test_invalid_priority (test_ticket_manager.HelpdeskTests.test_invalid_priority) ... ok
+test_legacy_description_preserved (test_ticket_manager.HelpdeskTests.test_legacy_description_preserved) ... ok
+test_malformed_and_bad_structure_preserved (test_ticket_manager.HelpdeskTests.test_malformed_and_bad_structure_preserved) ... ok
+test_missing_file (test_ticket_manager.HelpdeskTests.test_missing_file) ... ok
+test_permission_failure_preserves_original (test_ticket_manager.HelpdeskTests.test_permission_failure_preserves_original) ... ok
+test_resolve_and_summary (test_ticket_manager.HelpdeskTests.test_resolve_and_summary) ... ok
+test_search_and_filters (test_ticket_manager.HelpdeskTests.test_search_and_filters) ... ok
+test_unknown_id (test_ticket_manager.HelpdeskTests.test_unknown_id) ... ok
+test_update_status_and_restart (test_ticket_manager.HelpdeskTests.test_update_status_and_restart) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.030s
+
+OK

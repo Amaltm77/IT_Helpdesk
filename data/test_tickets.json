@@ -1,0 +1,38 @@
+[
+    {
+        "ticket_id": "TKT-1001",
+        "requester_name": "Arun Kumar",
+        "requester_email": "arun@example.com",
+        "category": "Hardware",
+        "description": "Keyboard is not working",
+        "priority": "High",
+        "status": "Open",
+        "assigned_to": "",
+        "created_at": "2026-12-19 01:15:37",
+        "updated_at": "2026-12-19 01:15:37"
+    },
+    {
+        "ticket_id": "TKT-1002",
+        "requester_name": "Priya Sharma",
+        "requester_email": "priya@example.com",
+        "category": "Network",
+        "description": "Unable to connect to Wi-Fi",
+        "priority": "Medium",
+        "status": "In Progress",
+        "assigned_to": "Anil",
+        "created_at": "2026-12-19 01:15:37",
+        "updated_at": "2026-12-19 01:15:37"
+    },
+    {
+        "ticket_id": "TKT-1003",
+        "requester_name": "Meera Nair",
+        "requester_email": "meera@example.com",
+        "category": "Account",
+        "description": "Unable to reset password",
+        "priority": "Critical",
+        "status": "Open",
+        "assigned_to": "Rahul",
+        "created_at": "2026-12-19 01:15:37",
+        "updated_at": "2026-12-19 01:15:37"
+    }
+]
